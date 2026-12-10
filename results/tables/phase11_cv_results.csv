@@ -1,0 +1,8 @@
+config,cv_auc,sd_over_repeats,ci_low,ci_high
+v1_perclass_k4,0.705,0.032,0.619,0.795
+v1_pooled_k4,0.707,0.026,0.611,0.796
+v1_pooled_k6,0.702,0.029,0.62,0.784
+wavelet_pooled_k4,0.757,0.015,0.674,0.839
+all_pooled_k4,0.731,0.022,0.639,0.823
+all_pooled_k6,0.721,0.022,0.626,0.799
+age_only,0.635,0.0,0.524,0.735

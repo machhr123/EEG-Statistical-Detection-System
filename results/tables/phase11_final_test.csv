@@ -1,0 +1,2 @@
+features,gamma,AUC,AUC_low,AUC_high,TP,FP,TN,FN,Pd,Pfa,precision,accuracy
+wav_frontal_teager_mean;wav_parietal_rel_energy_D4;wav_occipital_rel_energy_D3;wav_rel_energy_D2,0.8707,0.793,0.577,0.949,4,2,16,7,0.364,0.111,0.667,0.69
